@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JOSSUS</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Archivo CSS Personalizado -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Partículas de fondo -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+              <img src="assets/imi.png" alt="JOSSUS" class="logo-navbar">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio"><i class="fas fa-home me-1"></i>Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios"><i class="fas fa-cogs me-1"></i>Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#estadisticas"><i class="fas fa-chart-line me-1"></i>Resultados</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonios"><i class="fas fa-star me-1"></i>Testimonios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto"><i class="fas fa-envelope me-1"></i>Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 hero-content">
+                    <h1>Tu Solución Inteligente</h1>
+                    <p><strong>Ahorra hasta un 30% en costos</strong> mientras nosotros gestionamos los insumos por ti. Encuentra los mejores precios sin esfuerzo.</p>
+                    <a href="#contacto" class="cta-button">
+                        <i class="fas fa-rocket me-3" style="font-size: 1.25em;"></i>Comienza a Ahorrar Ahora
+                    </a>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="assets/logo1.png" 
+                         alt="Logística inteligente" class="img-fluid rounded-4 shadow-lg" style="max-height: 500px; object-fit: cover;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Estadísticas -->
+    <section id="estadisticas" class="stats">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-3 col-sm-6 mb-4 stat-item">
+                    <span class="stat-number" data-target="5000">0</span>
+                    <h4>Empresas Satisfechas</h4>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4 stat-item">
+                    <span class="stat-number" data-target="25000">0</span>
+                    <h4>Proveedores Activos</h4>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4 stat-item">
+                    <span class="stat-number" data-target="40">0</span>
+                    <h4>% de Ahorro Promedio</h4>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4 stat-item">
+                    <span class="stat-number" data-target="24">0</span>
+                    <h4>Horas Ahorradas/Mes</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="display-4 fw-bold mb-4" style="color: var(--primary);">Nuestros Servicios</h2>
+                    <p class="lead text-muted">Todo lo que necesitas para optimizar tu cadena de suministro</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-search-dollar"></i>
+                        </div>
+                        <h4 class="mb-3">Búsqueda Inteligente</h4>
+                        <p>Encontramos los mejores proveedores con los precios más competitivos del mercado.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h4 class="mb-3">Negociación Experta</h4>
+                        <p>Nuestro equipo negocia en tu nombre para conseguir las mejores condiciones.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <h4 class="mb-3">Logística Optimizada</h4>
+                        <p>Coordinamos entregas rápidas y eficientes directamente a tu puerta.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section id="testimonios" class="testimonials">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center mb-5">
+                    <h2 class="display-4 fw-bold mb-4">Lo que Dicen Nuestros Clientes</h2>
+                    <p class="lead opacity-75">Empresas reales, resultados reales</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="testimonial-card">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&w=100&h=100&fit=crop&crop=face" 
+                                 class="rounded-circle me-3" style="width: 60px; height: 60px; object-fit: cover;">
+                            <div>
+                                <h5 class="mb-0">María González</h5>
+                                <small class="opacity-75">Gerente de Compras - TechCorp</small>
+                            </div>
+                        </div>
+                        <p class="mb-0">"Hemos reducido nuestros costos en un 38% en solo 6 meses. ¡Increíble servicio!"</p>
+                        <div class="mt-3">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="testimonial-card">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&w=100&h=100&fit=crop&crop=face" 
+                                 class="rounded-circle me-3" style="width: 60px; height: 60px; object-fit: cover;">
+                            <div>
+                                <h5 class="mb-0">Carlos Ramírez</h5>
+                                <small class="opacity-75">CEO - ManufacSA</small>
+                            </div>
+                        </div>
+                        <p class="mb-0">"El equipo de EconoSupply nos ha salvado cientos de horas de trabajo. 100% recomendado."</p>
+                        <div class="mt-3">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center mb-5">
+                    <h2 class="display-4 fw-bold mb-4" style="color: var(--primary);">Comienza a Ahorrar Hoy</h2>
+                    <p class="lead text-muted">Solicita tu cotización gratuita en menos de 2 minutos</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="contact-form">
+                        <form>
+                            <div class="row">
+                                <div class="col-md-6 mb-4">
+                                    <input type="text" class="form-control form-control-lg" placeholder="Nombre de la Empresa">
+                                </div>
+                                <div class="col-md-6 mb-4">
+                                    <input type="email" class="form-control form-control-lg" placeholder="Correo Electrónico">
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-4">
+                                    <input type="text" class="form-control form-control-lg" placeholder="Teléfono">
+                                </div>
+                                <div class="col-md-6 mb-4">
+                                    <select class="form-select form-control-lg">
+                                        <option>Selecciona tu industria</option>
+                                        <option>Manufactura</option>
+                                        <option>Construcción</option>
+                                        <option>Retail</option>
+                                        <option>Tecnología</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="mb-4">
+                                <textarea class="form-control form-control-lg" rows="4" placeholder="Cuéntanos qué necesitas..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-lg w-100 cta-button" style="border-radius: 50px;">
+                                <i class="fas fa-paper-plane me-2"></i>Recibir Cotización Gratis
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-3"><i class="fas fa-truck me-2"></i>EconoSupply</h5>
+                    <p class="opacity-75">Tu aliado estratégico para optimizar costos y cadena de suministro.</p>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-3">Contacto</h5>
+                    <p><i class="fas fa-phone me-2"></i>+1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope me-2"></i>hola@economysupply.com</p>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-3">Síguenos</h5>
+                    <div>
+                        <a href="#" class="text-white me-3"><i class="fab fa-linkedin fa-2x"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-2x"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-facebook fa-2x"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 opacity-25">
+            <div class="text-center">
+                <p class="mb-0 opacity-75">&copy; 2024 EconoSupply. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Archivo JS Personalizado -->
+    <script src="js/app.js"></script>
+</body>
+</html>
